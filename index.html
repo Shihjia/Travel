@@ -30,6 +30,12 @@
     flex-wrap: wrap;
     gap: 20px;
   }
+  .trip-card--chiayi { width: 100%; }
+  .trip-card--chiayi .trip-card__cover {
+    background: linear-gradient(135deg, var(--sky), #4FC3D9 55%, var(--sun));
+  }
+  .trip-card--chiayi .chip { background: #fff; }
+  .trip-card--chiayi:focus-visible { outline: 3px solid var(--sky-ink); outline-offset: 4px; }
   /* 不用負 margin 往上拉，否則第一個 .year-row（margin-top:30px）會疊到 hero 下緣 */
   .portal-body { margin-top: 0; }
 </style>
@@ -43,6 +49,24 @@
 </header>
 
 <main class="container portal-body">
+
+  <div class="year-row">
+    <span class="year-row__num">2027</span>
+    <span class="year-row__line"></span>
+  </div>
+
+  <div class="trip-grid">
+    <a class="trip-card trip-card--chiayi" href="2027-chiayi/index.html">
+      <div class="trip-card__cover">
+        <span class="chip" aria-hidden="true">01/23 – 01/24</span>
+      </div>
+      <div class="trip-card__body">
+        <div class="trip-card__title">嘉義里白包棟家族旅遊</div>
+        <div class="trip-card__dates">2027/01/23（六）～01/24（日）・兩天一夜</div>
+        <div class="day-card__link">查看行程</div>
+      </div>
+    </a>
+  </div>
 
   <div class="year-row">
     <span class="year-row__num">2026</span>
